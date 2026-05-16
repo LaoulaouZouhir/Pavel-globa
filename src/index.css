@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    font-family: 'Almarai', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  }
+
+  body {
+    @apply bg-black text-[#E1E0CC];
+  }
+}
+
+@layer utilities {
+  /* Using an extremely lightweight static noise PNG tile (around 100 bytes) instead of heavy SVG feTurbulence to fix the browser slowdown */
+  .noise-overlay {
+    background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyBAMAAADsEZWCAAAAGFBMVEUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMc8mCAAAABnRSTlMAAAAAAABupgeRAAAASUlEQVR42mNgwAIGhGDAgC0MGEAQwIAFDBiwAAMGEAQwYAEDBizAAG0QBjBgAUMGEAQQYAEDBizAgAEEAQxYwIABCzBgAEEAAwAAR/EA4T+rBToAAAAASUVORK5CYII=");
+    background-repeat: repeat;
+  }
+
+  .bg-noise {
+    background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyBAMAAADsEZWCAAAAGFBMVEUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMc8mCAAAABnRSTlMAAAAAAABupgeRAAAASUlEQVR42mNgwAIGhGDAgC0MGEAQwIAFDBiwAAMGEAQwYAEDBizAAG0QBjBgAUMGEAQQYAEDBizAgAEEAQxYwIABCzBgAEEAAwAAR/EA4T+rBToAAAAASUVORK5CYII=");
+    background-repeat: repeat;
+  }
+}
