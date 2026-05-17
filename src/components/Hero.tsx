@@ -52,7 +52,7 @@ export function Hero() {
                 transition={{ delay: 0.5, duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
                 className="text-primary/80 text-xs sm:text-sm md:text-base leading-[1.3] font-medium drop-shadow-md"
               >
-                Pavel is an elite network of performance coaches and athletes. Bound by discipline and driven by results, we strip away the noise to unlock your ultimate physical potential.
+                I am an elite performance coach offering dedicated 1:1 online coaching. Bound by discipline and driven by results, I strip away the noise to unlock your ultimate physical potential.
               </motion.p>
               <motion.button
                 initial={{ y: 20, opacity: 0 }}

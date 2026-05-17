@@ -3,9 +3,9 @@ import { ScrollRevealText } from './ScrollRevealText';
 
 export function About() {
   const headingSegments = [
-    { text: "We are Pavel,", className: "font-normal" },
-    { text: "elite performance coaches.", className: "font-serif italic text-primary" },
-    { text: "We specialize in strength, conditioning, and athletic transformation.", className: "font-normal" }
+    { text: "I am Pavel,", className: "font-normal" },
+    { text: "an elite performance coach.", className: "font-serif italic text-primary" },
+    { text: "I specialize in strength, conditioning, and athletic transformation.", className: "font-normal" }
   ];
 
   return (
@@ -28,7 +28,7 @@ export function About() {
 
           <div className="max-w-xl">
             <ScrollRevealText
-              text="Over the last decade, we have engineered training protocols for professional athletes, military personnel, and individuals ready to break their limits. Together, we build unshakeable discipline and physical mastery."
+              text="Over the last decade, I have engineered training protocols for professional athletes, military personnel, and individuals ready to break their limits. Together, I will help you build unshakeable discipline and physical mastery."
               className="text-[#DEDBC8] text-sm sm:text-base md:text-lg leading-relaxed justify-start font-medium"
             />
           </div>
