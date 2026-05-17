@@ -28,7 +28,7 @@ export function CTA() {
           transition={{ delay: 0.2, duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
           className="text-black/70 text-lg sm:text-xl md:text-2xl font-medium max-w-2xl mb-12"
         >
-          Stop waiting for the perfect moment. The standard is set. The time is now. Join Primal and rewrite your physical limits.
+          Stop waiting for the perfect moment. The standard is set. The time is now. Join Pavel and rewrite your physical limits.
         </motion.p>
 
         <motion.button

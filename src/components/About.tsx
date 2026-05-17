@@ -3,7 +3,7 @@ import { ScrollRevealText } from './ScrollRevealText';
 
 export function About() {
   const headingSegments = [
-    { text: "We are Primal,", className: "font-normal" },
+    { text: "We are Pavel,", className: "font-normal" },
     { text: "elite performance coaches.", className: "font-serif italic text-primary" },
     { text: "We specialize in strength, conditioning, and athletic transformation.", className: "font-normal" }
   ];
@@ -37,7 +37,7 @@ export function About() {
         {/* Right Side: Striking Image */}
         <div className="relative h-[500px] lg:h-[700px] rounded-3xl overflow-hidden group">
           <img
-            src="https://images.pexels.com/photos/1552242/pexels-photo-1552242.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+            src="/coach-about.png"
             alt="Elite athlete training"
             className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
           />

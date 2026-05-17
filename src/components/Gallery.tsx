@@ -16,7 +16,7 @@ export function Gallery() {
   return (
     <section className="bg-black py-16 md:py-24 overflow-hidden">
       <div className="mb-12 px-4 md:px-6 text-center">
-        <h2 className="text-primary text-3xl md:text-5xl font-medium tracking-tight">The Primal Standard.</h2>
+        <h2 className="text-primary text-3xl md:text-5xl font-medium tracking-tight">The Pavel Standard.</h2>
       </div>
 
       <div className="relative w-full flex overflow-hidden">
@@ -40,7 +40,7 @@ export function Gallery() {
             >
               <img
                 src={src}
-                alt="Primal training lifestyle"
+                alt="Pavel training lifestyle"
                 className="w-full h-full object-cover object-center grayscale opacity-80 transition-all duration-500 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105"
                 loading="lazy"
               />

@@ -4,9 +4,9 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-4 md:px-6 flex flex-col md:flex-row justify-between items-center gap-6">
 
         <div className="text-center md:text-left">
-          <h2 className="text-2xl font-medium text-[#E1E0CC] mb-1">Primal</h2>
+          <h2 className="text-2xl font-medium text-[#E1E0CC] mb-1">Pavel</h2>
           <p className="text-gray-500 text-xs sm:text-sm">
-            © {new Date().getFullYear()} Primal Fitness. All rights reserved.
+            © {new Date().getFullYear()} Pavel Fitness. All rights reserved.
           </p>
         </div>
 

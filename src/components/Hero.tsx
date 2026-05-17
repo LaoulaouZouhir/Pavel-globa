@@ -10,7 +10,7 @@ export function Hero() {
         <img
           className="absolute inset-0 w-full h-full object-cover"
           // A fitness-themed video (using a high-quality free video of working out)
-          src="https://images.pexels.com/photos/1552252/pexels-photo-1552252.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1080&dpr=2" alt="Hero Background"
+          src="/coach-hero.png" alt="Hero Background"
         />
         {/* Overlays */}
         <div className="absolute inset-0 noise-overlay opacity-[0.4] mix-blend-overlay pointer-events-none" />
@@ -38,7 +38,7 @@ export function Hero() {
             {/* Left: Giant Heading */}
             <div className="md:col-span-8">
               <WordsPullUp
-                text="Primal"
+                text="Pavel"
                 showAsterisk
                 className="text-[26vw] sm:text-[24vw] md:text-[22vw] lg:text-[20vw] xl:text-[19vw] 2xl:text-[20vw] font-medium leading-[0.85] tracking-[-0.07em] text-[#E1E0CC]"
               />
@@ -52,7 +52,7 @@ export function Hero() {
                 transition={{ delay: 0.5, duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
                 className="text-primary/80 text-xs sm:text-sm md:text-base leading-[1.3] font-medium drop-shadow-md"
               >
-                Primal is an elite network of performance coaches and athletes. Bound by discipline and driven by results, we strip away the noise to unlock your ultimate physical potential.
+                Pavel is an elite network of performance coaches and athletes. Bound by discipline and driven by results, we strip away the noise to unlock your ultimate physical potential.
               </motion.p>
               <motion.button
                 initial={{ y: 20, opacity: 0 }}
