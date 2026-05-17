@@ -9,7 +9,7 @@ export function Testimonials() {
 
   const testimonials = [
     {
-      quote: "Primal completely rewired my approach to training. It's not just physical conditioning; it's mental armor. I've never been stronger.",
+      quote: "Pavel completely rewired my approach to training. It's not just physical conditioning; it's mental armor. I've never been stronger.",
       name: "David K.",
       role: "Triathlete"
     },

@@ -78,7 +78,7 @@ export function Features() {
             number="03"
             icon={<Flame className="w-8 h-8 sm:w-10 sm:h-10 text-primary" />}
             items={[
-              "Weekly coach check-ins",
+              "Weekly 1:1 check-ins",
               "Milestone & PR tracking",
               "Direct messaging support"
             ]}
